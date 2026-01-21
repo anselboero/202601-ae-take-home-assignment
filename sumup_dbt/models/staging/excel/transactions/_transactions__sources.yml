@@ -1,0 +1,35 @@
+version: 2
+
+sources:
+  - name: raw_transactions
+    meta:
+      external_location: "data/0_sources/transactions/*.xlsx"
+    tables:
+      - name: transactions
+        description: "transaction source"
+        meta:
+          external_location: "read_xlsx('data/0_sources/transactions/*.xlsx', sheet='transaction.csv', all_varchar=True)"
+        columns:
+          - name: id
+            description: "Unique identifier for each transaction"
+          - name: device_id
+            description: "Identifier for the device associated with the transaction"
+          - name: product_name
+            description: "Name of the product involved in the transaction"
+          - name: product_sku
+            description: "SKU of the product involved in the transaction"
+            type: string
+          - name: category_name
+            description: "Category of the product involved in the transaction"
+          - name: amount
+            description: "Amount of the transaction"
+          - name: status
+            description: "Status of the transaction"
+          - name: card_number
+            description: "Card number used in the transaction"
+          - name: cvv
+            description: "CVV of the card used in the transaction"
+          - name: created_at
+            description: "Timestamp when the transaction record was created"
+          - name: happened_at
+            description: "Timestamp when the transaction happened"

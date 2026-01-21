@@ -1,0 +1,12 @@
+version: 2
+models:
+  - name: stg_excel__devices
+    description: |
+      Staging model for devices data imported from Excel files.
+    columns:
+      - name: device_id
+        description: "Unique identifier for each device"
+      - name: type_id
+        description: "Identifier for the type of device"
+      - name: store_id
+        description: "Identifier for the store associated with the device"

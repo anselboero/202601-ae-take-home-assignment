@@ -1,0 +1,23 @@
+version: 2
+models:
+  - name: stg_excel__stores
+    description: |
+      Staging model for stores data imported from Excel files.
+    columns:
+      - name: store_id
+        description: "Unique identifier for each store"
+      - name: customer_id
+        description: "Identifier for the customer associated with the store"
+      - name: name
+        description: "Name of the store"
+      - name: address
+        description: "Physical address of the store"
+      - name: city
+        description: "City where the store is located"
+      - name: country
+        description: "Country where the store is located"
+      - name: type
+        description: "Type classification of the store"
+      - name: created_at
+        description: "Timestamp when the store was created"
+      

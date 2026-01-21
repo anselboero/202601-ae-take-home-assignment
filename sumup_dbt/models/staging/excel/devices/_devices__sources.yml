@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: raw_devices
+    meta:
+      external_location: "data/0_sources/devices/*.xlsx"
+    tables:
+      - name: devices
+        description: "device source"
+        meta:
+          options: "sheet='device.csv'"
+        columns:
+          - name: id
+            description: "Unique identifier for each device"
+          - name: type
+            description: "Type of the device"
+          - name: store_id
+            description: "Identifier for the store associated with the device"

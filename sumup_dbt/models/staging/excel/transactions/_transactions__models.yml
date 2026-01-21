@@ -1,0 +1,30 @@
+version: 2
+models:
+  - name: stg_excel__transactions
+    description: |
+      Staging model for transactions data imported from Excel files.
+    columns:
+      - name: transaction_id
+        description: "Unique identifier for each transaction"
+      - name: device_id
+        description: "Identifier for the device associated with the transaction"
+      - name: product
+        description: "Name of the product involved in the transaction"
+      - name: product_sku
+        description: "SKU of the product involved in the transaction"
+      - name: category
+        description: "Category of the product involved in the transaction"
+      - name: currency
+        description: "Currency of the transaction amount"
+      - name: amount
+        description: "Amount of the transaction"
+      - name: status
+        description: "Status of the transaction"
+      - name: card_number
+        description: "Card number used in the transaction"
+      - name: cvv
+        description: "CVV of the card used in the transaction"
+      - name: created_at
+        description: "Timestamp when the transaction record was created"
+      - name: completed_at
+        description: "Timestamp when the transaction was completed"

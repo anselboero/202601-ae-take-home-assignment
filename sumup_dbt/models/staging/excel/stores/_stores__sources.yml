@@ -1,0 +1,28 @@
+version: 2
+
+sources:
+  - name: raw_stores
+    meta:
+      external_location: "data/0_sources/stores/*.xlsx"
+    tables:
+      - name: stores
+        description: "device source"
+        meta:
+          options: "sheet='store.csv'"
+        columns:
+          - name: id
+            description: "Unique identifier for each device"
+          - name: name
+            description: "Name of the store"
+          - name: address
+            description: "Address of the store"
+          - name: city
+            description: "City where the store is located"
+          - name: country
+            description: "Country where the store is located"
+          - name: created_at
+            description: "Timestamp when the store record was created"
+          - name: typology
+            description: "Type of store"
+          - name: customer_id
+            description: "Identifier for the customer associated with the store"

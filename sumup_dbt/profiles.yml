@@ -1,0 +1,8 @@
+sumup_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: 'data/1_dwh/sumup_dwh.duckdb'
+      extensions:
+        - excel
